@@ -92,19 +92,19 @@
         <version.min.java>21</version.min.java>
         <version.min.maven>3.9.16</version.min.maven>
 
-        <version.maven-wrapper-plugin>3.3.4</version.maven-wrapper-plugin>
+        <version.maven-wrapper-plugin>3.4.0</version.maven-wrapper-plugin>
         <version.maven-compiler-plugin>3.16.0</version.maven-compiler-plugin>
         <version.maven-surefire-plugin>3.7.0</version.maven-surefire-plugin>
         <version.maven-install-plugin>3.2.0</version.maven-install-plugin>
         <version.maven-release-plugin>3.3.1</version.maven-release-plugin>
         <version.maven-deploy-plugin>3.2.0</version.maven-deploy-plugin>
         <version.license-maven-plugin>5.1.2</version.license-maven-plugin>
-        <version.enforcer.plugin>3.7.0</version.enforcer.plugin>
+        <version.enforcer.plugin>3.8.0</version.enforcer.plugin>
         <version.maven-resources-plugin>3.5.0</version.maven-resources-plugin>
         <version.maven-bundle-plugin>6.2.0</version.maven-bundle-plugin>
         <version.flatten-maven-plugin>1.10.1</version.flatten-maven-plugin>
 
-        <version.testng>7.12.0</version.testng>
+        <version.testng>7.13.0</version.testng>
 
         <enforcer.skip>false</enforcer.skip>
     </properties>
